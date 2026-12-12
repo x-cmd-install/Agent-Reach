@@ -22,7 +22,7 @@ x install Agent-Reach
 | Sh | 387 | 29 | 49 | 2 |
 | Svg | 125 | 19 | 19 | 4 |
 | Toml | 67 | 0 | 9 | 1 |
-| Markdown | 0 | 964 | 399 | 16 |
+| Markdown | 0 | 1,001 | 408 | 16 |
 
 ## 源代码
 
@@ -31,36 +31,36 @@ x install Agent-Reach
 
 ## 发布
 
-- **最新版本**: `v1.6.1` (2026-11-01)
-- **最近提交**: 2026-11-24
+- **最新版本**: `v1.6.2` (2026-12-12)
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 119,547 · **Fork**: 10,833 · **开放 issue**: 337 · **贡献者**: 51
+- **Star**: 119,797 · **Fork**: 10,852 · **开放 issue**: 338 · **贡献者**: 51
 
 ## 累计统计
 
-- **发布数**: 9 · **已合并 PR**: 217 · **开放 PR**: 119 · **已关闭 issue**: 244 · **开放 issue**: 93 · **提交数**: 538
+- **发布数**: 10 · **已合并 PR**: 218 · **开放 PR**: 124 · **已关闭 issue**: 244 · **开放 issue**: 94 · **提交数**: 541
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 2 | 74 | 0 | 45 | 3 |
-| last60d | 2026-10-12 | 2 | 39 | 103 | 37 | 59 | 95 |
-| 90d | 2026-09-12 | 2 | 42 | 115 | 54 | 65 | 113 |
-| last180d | 2026-06-14 | 2 | 70 | 119 | 130 | 88 | 179 |
-| 360d | 2025-12-16 | 9 | 217 | 119 | 244 | 93 | 432 |
-| last720d | 2024-12-21 | 9 | 217 | 119 | 244 | 93 | 538 |
+| 30d | 2026-11-12 | 1 | 3 | 78 | 0 | 45 | 5 |
+| last60d | 2026-10-13 | 3 | 40 | 107 | 36 | 60 | 97 |
+| 90d | 2026-09-13 | 3 | 43 | 120 | 54 | 66 | 115 |
+| last180d | 2026-06-15 | 3 | 71 | 124 | 128 | 89 | 181 |
+| 360d | 2025-12-17 | 10 | 218 | 124 | 244 | 94 | 434 |
+| last720d | 2024-12-22 | 10 | 218 | 124 | 244 | 94 | 541 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [agent-reach.zip](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip) | 671.4 KiB | `other` |
-| [agent_reach-1.6.1-py3-none-any.whl](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1-py3-none-any.whl) | 160.8 KiB | `other` |
-| [agent_reach-1.6.1.tar.gz](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1.tar.gz) | 613.9 KiB | `native/unknown` |
+| [agent-reach.zip](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip) | 627.4 KiB | `other` |
+| [agent_reach-1.6.2-py3-none-any.whl](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2-py3-none-any.whl) | 164.7 KiB | `other` |
+| [agent_reach-1.6.2.tar.gz](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2.tar.gz) | 567.9 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ Agent-Reach 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:40:08Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:10:54Z._
