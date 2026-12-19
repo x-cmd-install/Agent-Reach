@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 642448,
       "digest": "sha256:f68440550018764d935317437e404c091fa54db789d5b87c0ea80968393edd92",
-      "download_count": 52621,
+      "download_count": 60530,
       "created_at": "2026-12-12T07:18:30Z",
       "updated_at": "2026-12-12T07:18:31Z",
       "browser_download_url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 168632,
       "digest": "sha256:09f4c416fafddd2d7a8c87c711002c258d5fe7e98c68d6f0f83fb1e0bf9f83d6",
-      "download_count": 2063,
+      "download_count": 2330,
       "created_at": "2026-12-12T07:18:30Z",
       "updated_at": "2026-12-12T07:18:31Z",
       "browser_download_url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 581550,
       "digest": "sha256:d776b8ae03edbdb5a6d74962ccb783f48c59dbfbdd2362251a74da4480e7ac8b",
-      "download_count": 143,
+      "download_count": 163,
       "created_at": "2026-12-12T07:18:30Z",
       "updated_at": "2026-12-12T07:18:31Z",
       "browser_download_url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2.tar.gz"
