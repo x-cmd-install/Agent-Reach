@@ -37,22 +37,22 @@ Total: **13,760** lines of code across **112** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 121,996 · **Forks**: 11,084 · **Open issues**: 348 · **Contributors**: 51
+- **Stars**: 122,282 · **Forks**: 11,110 · **Open issues**: 349 · **Contributors**: 51
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 218 · **Open PRs**: 149 · **Closed issues**: 244 · **Open issues**: 104 · **Commits**: 541
+- **Releases**: 10 · **Merged PRs**: 218 · **Open PRs**: 153 · **Closed issues**: 244 · **Open issues**: 105 · **Commits**: 541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 3 | 70 | 0 | 44 | 5 |
-| last60d | 2026-10-20 | 3 | 37 | 131 | 30 | 70 | 71 |
-| 90d | 2026-09-20 | 3 | 43 | 142 | 49 | 75 | 114 |
-| last180d | 2026-06-22 | 3 | 66 | 149 | 118 | 98 | 176 |
-| 360d | 2025-12-24 | 10 | 218 | 149 | 244 | 104 | 434 |
-| last720d | 2024-12-29 | 10 | 218 | 149 | 244 | 104 | 541 |
+| 30d | 2026-11-20 | 1 | 3 | 71 | 0 | 41 | 5 |
+| last60d | 2026-10-21 | 3 | 37 | 135 | 28 | 71 | 71 |
+| 90d | 2026-09-21 | 3 | 43 | 146 | 49 | 76 | 114 |
+| last180d | 2026-06-23 | 3 | 65 | 153 | 117 | 99 | 176 |
+| 360d | 2025-12-25 | 10 | 218 | 153 | 244 | 105 | 434 |
+| last720d | 2024-12-30 | 10 | 218 | 153 | 244 | 105 | 541 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for Agent-Reach lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:36:50Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:40:54Z._
