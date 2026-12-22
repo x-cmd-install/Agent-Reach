@@ -14,45 +14,46 @@ x install Agent-Reach
 
 ## Code insight
 
-Total: **13,760** lines of code across **112** files in the top 5 languages.
+Total: **14,029** lines of code across **114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 13,181 | 319 | 2,972 | 89 |
+| Python | 13,450 | 325 | 3,045 | 91 |
 | Sh | 387 | 29 | 49 | 2 |
 | Svg | 125 | 19 | 19 | 4 |
 | Toml | 67 | 0 | 9 | 1 |
-| Markdown | 0 | 1,001 | 408 | 16 |
+| Markdown | 0 | 1,025 | 424 | 16 |
 
 ## Source
 
 - **Upstream**: <https://github.com/Panniantong/Agent-Reach>
+- **Homepage**: <https://agent-reach.ai>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v1.6.2` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-22
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 122,555 · **Forks**: 11,131 · **Open issues**: 350 · **Contributors**: 51
+- **Stars**: 122,809 · **Forks**: 11,159 · **Open issues**: 357 · **Contributors**: 51
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 218 · **Open PRs**: 156 · **Closed issues**: 244 · **Open issues**: 106 · **Commits**: 541
+- **Releases**: 10 · **Merged PRs**: 222 · **Open PRs**: 159 · **Closed issues**: 244 · **Open issues**: 113 · **Commits**: 545
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 3 | 69 | 0 | 41 | 2 |
-| last60d | 2026-10-22 | 3 | 37 | 137 | 28 | 71 | 41 |
-| 90d | 2026-09-22 | 3 | 43 | 149 | 49 | 77 | 114 |
-| last180d | 2026-06-24 | 3 | 65 | 156 | 115 | 100 | 172 |
-| 360d | 2025-12-26 | 10 | 218 | 156 | 244 | 106 | 434 |
-| last720d | 2024-12-31 | 10 | 218 | 156 | 244 | 106 | 541 |
+| 30d | 2026-11-22 | 1 | 6 | 72 | 0 | 48 | 6 |
+| last60d | 2026-10-23 | 3 | 41 | 140 | 28 | 78 | 45 |
+| 90d | 2026-09-23 | 3 | 47 | 150 | 49 | 83 | 118 |
+| last180d | 2026-06-25 | 3 | 69 | 159 | 113 | 107 | 176 |
+| 360d | 2025-12-27 | 10 | 222 | 159 | 244 | 113 | 438 |
+| last720d | 2025-01-01 | 10 | 222 | 159 | 244 | 113 | 545 |
 
 ## Release assets
 
@@ -71,4 +72,4 @@ Install metadata for Agent-Reach lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:32Z._
