@@ -14,15 +14,15 @@ x install Agent-Reach
 
 ## Code insight
 
-Total: **14,029** lines of code across **114** files in the top 5 languages.
+Total: **14,817** lines of code across **115** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 13,450 | 325 | 3,045 | 91 |
+| Python | 14,238 | 353 | 3,264 | 92 |
 | Sh | 387 | 29 | 49 | 2 |
 | Svg | 125 | 19 | 19 | 4 |
 | Toml | 67 | 0 | 9 | 1 |
-| Markdown | 0 | 1,025 | 424 | 16 |
+| Markdown | 0 | 1,065 | 434 | 16 |
 
 ## Source
 
@@ -32,36 +32,36 @@ Total: **14,029** lines of code across **114** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.6.2` (2026-12-12)
+- **Latest**: `v1.6.3` (2026-12-22)
 - **Last commit**: 2026-12-22
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 122,809 · **Forks**: 11,159 · **Open issues**: 357 · **Contributors**: 51
+- **Stars**: 123,052 · **Forks**: 11,188 · **Open issues**: 358 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 222 · **Open PRs**: 159 · **Closed issues**: 244 · **Open issues**: 113 · **Commits**: 545
+- **Releases**: 11 · **Merged PRs**: 239 · **Open PRs**: 137 · **Closed issues**: 250 · **Open issues**: 108 · **Commits**: 594
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 6 | 72 | 0 | 48 | 6 |
-| last60d | 2026-10-23 | 3 | 41 | 140 | 28 | 78 | 45 |
-| 90d | 2026-09-23 | 3 | 47 | 150 | 49 | 83 | 118 |
-| last180d | 2026-06-25 | 3 | 69 | 159 | 113 | 107 | 176 |
-| 360d | 2025-12-27 | 10 | 222 | 159 | 244 | 113 | 438 |
-| last720d | 2025-01-01 | 10 | 222 | 159 | 244 | 113 | 545 |
+| 30d | 2026-11-23 | 2 | 12 | 63 | 2 | 47 | 18 |
+| last60d | 2026-10-24 | 3 | 57 | 117 | 33 | 74 | 69 |
+| 90d | 2026-09-24 | 4 | 64 | 128 | 54 | 79 | 143 |
+| last180d | 2026-06-26 | 4 | 86 | 137 | 118 | 102 | 201 |
+| 360d | 2025-12-28 | 11 | 239 | 137 | 250 | 108 | 463 |
+| last720d | 2025-01-02 | 11 | 239 | 137 | 250 | 108 | 594 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [agent-reach.zip](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip) | 627.4 KiB | `other` |
-| [agent_reach-1.6.2-py3-none-any.whl](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2-py3-none-any.whl) | 164.7 KiB | `other` |
-| [agent_reach-1.6.2.tar.gz](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent_reach-1.6.2.tar.gz) | 567.9 KiB | `native/unknown` |
+| [agent-reach.zip](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.3/agent-reach.zip) | 648.4 KiB | `other` |
+| [agent_reach-1.6.3-py3-none-any.whl](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.3/agent_reach-1.6.3-py3-none-any.whl) | 171.0 KiB | `other` |
+| [agent_reach-1.6.3.tar.gz](https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.3/agent_reach-1.6.3.tar.gz) | 585.9 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for Agent-Reach lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:32Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:34:20Z._
