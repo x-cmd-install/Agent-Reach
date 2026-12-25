@@ -14,7 +14,7 @@ x install Agent-Reach
 
 ## Code insight
 
-Total: **14,817** lines of code across **115** files in the top 5 languages.
+Total: **14,817** lines of code across **120** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **14,817** lines of code across **115** files in the top 5 languages.
 | Sh | 387 | 29 | 49 | 2 |
 | Svg | 125 | 19 | 19 | 4 |
 | Toml | 67 | 0 | 9 | 1 |
-| Markdown | 0 | 1,065 | 434 | 16 |
+| Markdown | 0 | 2,045 | 882 | 21 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **14,817** lines of code across **115** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.3` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 123,276 · **Forks**: 11,205 · **Open issues**: 362 · **Contributors**: 59
+- **Stars**: 123,498 · **Forks**: 11,240 · **Open issues**: 362 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 239 · **Open PRs**: 145 · **Closed issues**: 251 · **Open issues**: 111 · **Commits**: 594
+- **Releases**: 11 · **Merged PRs**: 241 · **Open PRs**: 153 · **Closed issues**: 251 · **Open issues**: 111 · **Commits**: 596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 11 | 71 | 3 | 49 | 18 |
-| last60d | 2026-10-25 | 3 | 56 | 124 | 33 | 75 | 69 |
-| 90d | 2026-09-25 | 4 | 64 | 136 | 55 | 82 | 143 |
-| last180d | 2026-06-27 | 4 | 86 | 145 | 118 | 104 | 201 |
-| 360d | 2025-12-29 | 11 | 239 | 145 | 251 | 111 | 463 |
-| last720d | 2025-01-03 | 11 | 239 | 145 | 251 | 111 | 594 |
+| 30d | 2026-11-25 | 2 | 13 | 79 | 3 | 49 | 20 |
+| last60d | 2026-10-26 | 3 | 52 | 132 | 26 | 75 | 71 |
+| 90d | 2026-09-26 | 4 | 66 | 144 | 54 | 82 | 145 |
+| last180d | 2026-06-28 | 4 | 88 | 153 | 116 | 104 | 203 |
+| 360d | 2025-12-30 | 11 | 241 | 153 | 251 | 111 | 465 |
+| last720d | 2025-01-04 | 11 | 241 | 153 | 251 | 111 | 596 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for Agent-Reach lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:03Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:45:26Z._
